@@ -1,3 +1,5 @@
+Retos propuestos [aquí](https://github.com/myTeachingURJC/Mecatronica/wiki/L2:-Wiki.-Dise%C3%B1o-2D.-Inkscape).
+
 ## Reto 1: Cabeza de un robot
 
 ![](https://github.com/jmrtzma/Mecatronica-2021-2022/blob/main/wiki/inkscape/svg/cabeza_robot.svg)
