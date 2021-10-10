@@ -1,1 +1,1 @@
-Retos propuestos [aqui](https://github.com/Carlosalpha1/mecatronica-2021-2022/wiki/Retos-con-Freecad).
+Retos propuestos [aqui](https://github.com/myTeachingURJC/Mecatronica/wiki/L3:-Dise%C3%B1o-3D.-FreeCAD).
